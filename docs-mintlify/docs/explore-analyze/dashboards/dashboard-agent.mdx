@@ -174,7 +174,9 @@ How it works and what to expect:
   added it yourself. Where neither is the case, the agent leaves that field as
   it is and tells you it couldn't change it, while the rest of your request
   still applies. A control whose [visibility][ref-control-visibility] is
-  **Disabled** also can't be changed.
+  **Disabled** or **Hidden** also can't be changed. On a field with several
+  filters, the agent can change the field when any of them is visible, and the
+  value lands as a link's would.
 - **Time granularity stays within the control's allowed granularities.** If a
   time-granularity control restricts which granularities viewers can pick, the
   agent only chooses from that set, the

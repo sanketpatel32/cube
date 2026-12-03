@@ -214,7 +214,11 @@ A few rules decide which rows appear:
 - A filter whose [visibility][ref-visibility] is **Disabled** has no row,
   because a disabled filter [ignores a value passed to it in a
   link][ref-link-parameters].
-- Two controls of the same type on the same member share one row.
+- Two controls of the same type on the same member share one row. For filters,
+  that is the row of the first enabled filter on the member, and the value
+  applies to every enabled filter on it, as a [link][ref-link-parameters] does.
+  A Disabled filter before it doesn't remove the row. When you set a value in
+  one of those filters on the dashboard, a new schedule starts the row at it.
 - If no row can appear — the published version of a dashboard has no control, no
   control is [added](#added-controls) or chart [cross-filtered](#cross-filters)
   on the page you opened the dialog from, and the schedule holds no added
